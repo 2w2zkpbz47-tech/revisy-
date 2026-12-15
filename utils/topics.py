@@ -57,7 +57,7 @@ TOPICS = {
         "Medicine Through Time",
         "Elizabethan England",
         "Nazi Germany",
-        "Native Americans"
+        "American West"
     ],
     "sociology": [
         "Families & Households",
